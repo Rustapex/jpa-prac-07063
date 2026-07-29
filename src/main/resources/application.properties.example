@@ -1,0 +1,14 @@
+# Copy this file to application.properties and replace the placeholders locally.
+spring.application.name=NAME
+spring.datasource.driver-class-name=DRIVER_CLASS_NAME
+spring.datasource.url=JDBC_URL
+spring.datasource.username=USERNAME
+spring.datasource.password=PASSWORD
+spring.jpa.database=DATABASE
+spring.jpa.hibernate.ddl-auto=DDL_AUTO
+spring.jpa.hibernate.dialect=DIALECT
+spring.jpa.show-sql=SHOW_SQL
+spring.jpa.properties.hibernate.format_sql=FORMAT_SQL
+spring.jpa.properties.hibernate.enable_lazy_load_no_trans=ENABLE_LAZY_LOAD_NO_TRANS
+logging.level.org.hibernate.SQL=LOG_LEVEL
+logging.level.org.hibernate.type.descriptor.sql=LOG_LEVEL
